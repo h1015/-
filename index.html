@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>حسام للاتصالات</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Cairo', Arial, sans-serif;
+            background: #111;
+            color: #fff;
+        }
+
+        header {
+            background: linear-gradient(to left, #000, #2c2c2c);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid gold;
+        }
+
+        header h1 {
+            color: gold;
+            margin: 0;
+            font-size: 36px;
+        }
+
+        nav {
+            background: #000;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: gold;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover;
+        }
+
+        .hero h2 {
+            background: rgba(0,0,0,0.6);
+            display: inline-block;
+            padding: 15px;
+            border-radius: 10px;
+            color: gold;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .product {
+            background: #1c1c1c;
+            border: 1px solid gold;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .product h3 {
+            color: gold;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid gold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>حسام للاتصالات</h1>
+    <p>الفخامة في عالم التقنية</p>
+</header>
+
+<nav>
+    <a href="#">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<section class="hero">
+    <h2>أحدث الحواسيب والأجهزة الذكية</h2>
+</section>
+
+<section class="section" id="products">
+    <h2 style="color:gold;">منتجاتنا</h2>
+
+    <div class="products">
+        <div class="product">
+            <h3>💻 حواسيب</h3>
+            <p>لابتوبات – كمبيوترات مكتبية – ألعاب</p>
+        </div>
+
+        <div class="product">
+            <h3>📱 أجهزة ذكية</h3>
+            <p>هواتف – تابلت – إكسسوارات</p>
+        </div>
+
+        <div class="product">
+            <h3>⌨️ ملحقات</h3>
+            <p>كيبورد – ماوس – سماعات</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2 style="color:gold;">من نحن</h2>
+    <p>
+        حسام للاتصالات متخصصون في بيع أحدث الأجهزة التقنية  
+        بجودة عالية وأسعار منافسة.
+    </p>
+</section>
+
+<section class="section" id="contact">
+    <h2 style="color:gold;">تواصل معنا</h2>
+    <p>+رقم الهادف 212718377580</p>
+    <p>😧لموقع : حلب /مزرعة الورد الشرقية</p>
+</section>
+
+<footer>
+    © 2026 جميع الحقوق محفوظة – حسام للاتصالات
+</footer>
+
+</body>
+</html>
